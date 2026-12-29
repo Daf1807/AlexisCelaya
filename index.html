@@ -153,7 +153,13 @@ footer{background:#0b2639;color:#c5d4d9;padding:30px 0;font-size:12px}
  .section{padding:70px 0}.split,.training,.contact-layout{grid-template-columns:1fr;gap:30px}
  .services-grid{grid-template-columns:1fr 1fr}.service{padding:22px;min-height:205px}
  .method-grid{grid-template-columns:1fr;gap:27px}.method{padding-top:17px}.faq-grid{grid-template-columns:1fr}
- .gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.gallery-item{aspect-ratio:4/3;min-height:0}.gallery-item.certificate-item{grid-column:1/-1;aspect-ratio:4/3}.gallery-item.certificate-item img{object-fit:contain;padding:8px}
+ .gallery-grid{grid-template-columns:1fr;gap:22px;align-items:start}
+ .gallery-item{aspect-ratio:auto;min-height:0;height:auto;border-radius:16px;overflow:hidden;padding:10px;background:#fff}
+ .gallery-item img{width:100%;height:auto;max-height:460px;object-fit:contain;border-radius:10px;background:#f4f6f4}
+ .gallery-item video{position:static!important;inset:auto!important;z-index:auto!important;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;border-radius:10px;background:#102f46}
+ .gallery-item.certificate-item{grid-column:auto;aspect-ratio:auto;height:auto;padding:12px;background:#fff}
+ .gallery-item.certificate-item img{width:100%;height:auto;max-height:none;object-fit:contain;padding:0;background:#f5f7f5}
+ .gallery-placeholder{border-radius:10px}
  .stat-strip{margin-top:35px}.stat strong{font-size:24px}.stat span{font-size:9px}
  .mobile-contact{display:flex;position:fixed;z-index:40;bottom:0;left:0;right:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(248,247,242,.96);border-top:1px solid var(--line);backdrop-filter:blur(12px)}
  .mobile-contact .btn{width:100%}footer{padding-bottom:88px}
@@ -162,7 +168,7 @@ footer{background:#0b2639;color:#c5d4d9;padding:30px 0;font-size:12px}
  .identity strong{font-size:15px}.identity small{font-size:9px}.logo{width:40px;height:40px}
  h1{font-size:42px}.hero-meta{gap:16px}.services-grid{grid-template-columns:1fr}.service{min-height:auto}
  .values{grid-template-columns:1fr 1fr 1fr}.value{font-size:11px;padding:12px 8px}
- .gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.gallery-item.certificate-item{aspect-ratio:4/3}
+ .gallery-grid{grid-template-columns:1fr;gap:20px}.gallery-item{padding:8px}.gallery-item img{max-height:400px}.gallery-item.certificate-item{aspect-ratio:auto;padding:10px}.gallery-item.certificate-item img{max-height:none}
  .contact-banner{padding:28px 18px}.contact-banner h2{font-size:29px}
 }
 
@@ -256,6 +262,26 @@ main > section.page-section.is-active{display:block}
  .contact-whatsapp{font-size:12px;padding:15px 12px}
  .contact-map-card iframe{min-height:290px}
  .social-buttons{margin-top:14px}
+ .contact-main{padding:19px 17px!important;gap:0}
+ .contact-card-heading{align-items:flex-start;gap:11px;margin-bottom:12px}
+ .contact-icon{width:42px;height:42px;flex:0 0 42px;border-radius:12px;font-size:20px}
+ .contact-card-heading h3{font-size:23px;line-height:1.2}
+ .contact-description{font-size:13px;line-height:1.6;margin-bottom:16px}
+ .contact-whatsapp{min-height:52px;justify-content:center;gap:8px;text-align:center;font-size:12px;line-height:1.35;padding:13px 10px}
+ .contact-info-accordion{margin-top:16px;padding:0;border:1px solid #e1e9e7;border-radius:12px;background:#f8faf9;overflow:hidden}
+ .contact-info-accordion summary{display:block;padding:15px 42px 15px 15px;position:relative;font-size:14px;line-height:1.35}
+ .contact-info-accordion summary:after{position:absolute;right:15px;top:14px}
+ .accordion-hint{display:block;color:var(--muted);font-size:11px;font-weight:500;margin-top:4px}
+ .contact-info-content{padding:0 14px 12px}
+ .contact-info-content .contact-line{padding:11px 0;grid-template-columns:27px minmax(0,1fr);gap:9px;font-size:12px;overflow-wrap:anywhere}
+ .contact-info-content .contact-line>span{width:26px;height:26px}
+ .contact-info-content .contact-line b{font-size:11px}
+ .contact-map-card{padding:17px!important;gap:11px}
+ .map-card-heading h3{font-size:23px!important;line-height:1.2}
+ .map-card-heading p{font-size:12px;line-height:1.55}
+ .map-place-name{font-size:11px;line-height:1.45;overflow-wrap:anywhere}
+ .contact-map-card iframe{height:255px;min-height:255px}
+ .map-button{width:100%;min-height:48px;font-size:12px;text-align:center;padding:12px}
 }
 
 </style>
@@ -437,7 +463,8 @@ main > section.page-section.is-active{display:block}
     <div class="gallery-item"><video controls preload="metadata"><source src="video-2.mp4" type="video/mp4"></video><div class="gallery-placeholder"><span>▶</span><b>Video de trabajo</b></div></div>
     <div class="gallery-item certificate-item"><img src="certificado.png" alt="Certificado de formación de Alexis" onload="this.nextElementSibling.style.display='none'" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="gallery-placeholder"><span>▤</span><b>Certificado de formación</b></div></div>
    </div>
-     </div>
+   <div class="contact-line" style="margin-top:14px;background:white;padding:16px"><span>▤</span><div><b>Certificado de formación</b>Para mostrar la fotografía del certificado, coloca el archivo como <code>certificado.png</code> en la raíz del repositorio, junto al archivo index.html.</div></div>
+  </div>
  </div>
 </section>
 
@@ -456,15 +483,19 @@ main > section.page-section.is-active{display:block}
     <div class="contact-card-heading"><span class="contact-icon">✉</span><div><span class="contact-eyebrow">Estoy para atenderte</span><h3>Hablemos por WhatsApp</h3></div></div>
     <p class="contact-description">Escríbeme para consultar disponibilidad, explicar tu situación o conocer qué tipo de atención podría ser apropiada para ti.</p>
     <a class="btn contact-whatsapp" id="whatsapp-link" href="#contacto"><span class="whatsapp-symbol">☏</span> Consultar y agendar por WhatsApp <span>↗</span></a>
-    <div class="contact-details-title">Información para tu visita</div>
-    <div class="contact-line"><span>⌖</span><div><b>Ubicación del consultorio</b>Fisioterapeuta Quiropráctico lic. Alexis cdc<br><a href="https://www.google.com/maps/place/Fisioterapeuta+Quiropr%C3%A1ctico+lic.+Alexis+cdc,/@16.0560164,-93.8731368,17z/data=!3m1!4b1!4m6!3m5!1s0x859499dd4d41293d:0xcfa0829caa3931be!8m2!3d16.0560164!4d-93.8705619!16s%2Fg%2F11qqnx38br?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Ver ficha en Google Maps ↗</a></div></div>
-    <div class="contact-line"><span>⌂</span><div><b>Modalidad de atención</b>En consultorio o a domicilio, según el caso y previa coordinación.</div></div>
-    <div class="contact-line"><span>◷</span><div><b>Domingo a jueves</b>8:00 a. m. – 2:00 p. m. y 3:00 p. m. – 7:00 p. m.</div></div>
-    <div class="contact-line"><span>◷</span><div><b>Viernes</b>8:00 a. m. – 4:00 p. m.</div></div>
-    <div class="contact-line"><span>◷</span><div><b>Duración orientativa</b>Aproximadamente 30 minutos por zona; el tiempo puede variar.</div></div>
-    <div class="contact-line"><span>₱</span><div><b>Precios base</b>Atención normal: $400 pesos · Combo: $700 pesos.</div></div>
-    <div class="contact-line"><span>▣</span><div><b>Formas de pago</b>Efectivo y transferencia bancaria.</div></div>
-    <div class="social-buttons"><span class="social-pending">Instagram · Próximamente</span><span class="social-pending">TikTok · Próximamente</span></div>
+    <details class="contact-info-accordion">
+     <summary>Información para tu visita <span class="accordion-hint">Horarios, ubicación, precios y pagos</span></summary>
+     <div class="contact-info-content">
+      <div class="contact-line"><span>⌖</span><div><b>Ubicación del consultorio</b>Fisioterapeuta Quiropráctico lic. Alexis cdc<br><a href="https://www.google.com/maps/place/Fisioterapeuta+Quiropr%C3%A1ctico+lic.+Alexis+cdc,/@16.0560164,-93.8731368,17z/data=!3m1!4b1!4m6!3m5!1s0x859499dd4d41293d:0xcfa0829caa3931be!8m2!3d16.0560164!4d-93.8705619!16s%2Fg%2F11qqnx38br?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Ver ficha en Google Maps ↗</a></div></div>
+      <div class="contact-line"><span>⌂</span><div><b>Modalidad de atención</b>En consultorio o a domicilio, según el caso y previa coordinación.</div></div>
+      <div class="contact-line"><span>◷</span><div><b>Domingo a jueves</b>8:00 a. m. – 2:00 p. m. y 3:00 p. m. – 7:00 p. m.</div></div>
+      <div class="contact-line"><span>◷</span><div><b>Viernes</b>8:00 a. m. – 4:00 p. m.</div></div>
+      <div class="contact-line"><span>◷</span><div><b>Duración orientativa</b>Aproximadamente 30 minutos por zona; el tiempo puede variar.</div></div>
+      <div class="contact-line"><span>₱</span><div><b>Precios base</b>Atención normal: $400 pesos · Combo: $700 pesos.</div></div>
+      <div class="contact-line"><span>▣</span><div><b>Formas de pago</b>Efectivo y transferencia bancaria.</div></div>
+      <div class="social-buttons"><span class="social-pending">Instagram · Próximamente</span><span class="social-pending">TikTok · Próximamente</span></div>
+     </div>
+    </details>
    </div>
    <div class="contact-map-card">
     <div class="map-card-heading"><span class="contact-eyebrow">Cómo llegar</span><h3>Encuentra el consultorio</h3><p>Consulta la ubicación registrada en Google Maps y planifica tu visita.</p></div>
@@ -541,11 +572,6 @@ if (/^\d{10,15}$/.test(WHATSAPP_NUMBER)) {
 }
 
 document.querySelectorAll('.gallery-item video').forEach(video => {
-  video.addEventListener('loadedmetadata', () => {
-    video.style.position = 'absolute';
-    video.style.inset = '0';
-    video.style.zIndex = '2';
-  });
   video.addEventListener('error', () => { video.style.display = 'none'; });
 });
 </script>
