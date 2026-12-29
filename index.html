@@ -187,6 +187,30 @@ main > section.page-section.is-active{display:block}
  .contact-main{padding:24px}
 }
 
+
+/* Accesos rápidos del inicio: resumen pensado primero para celular */
+.home-shortcuts{margin-top:58px;padding-top:42px;border-top:1px solid rgba(16,47,70,.13)}
+.home-shortcuts-heading{max-width:650px;margin-bottom:24px}
+.home-shortcuts-heading h2{font:600 clamp(30px,3.5vw,42px)/1.15 var(--serif);color:var(--navy);margin:12px 0}
+.home-shortcuts-heading p{font-size:14px;color:var(--muted);margin:0}
+.shortcut-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.shortcut-card{display:flex;flex-direction:column;align-items:flex-start;min-height:174px;padding:20px;background:#fff;border:1px solid var(--line);transition:.2s}
+.shortcut-card:hover{border-color:var(--gold);transform:translateY(-2px);box-shadow:0 12px 30px rgba(16,47,70,.07)}
+.shortcut-number{font:500 13px var(--serif);color:var(--gold);letter-spacing:.12em}
+.shortcut-card strong{font:600 20px var(--serif);color:var(--navy);margin:13px 0 4px}
+.shortcut-card span:not(.shortcut-number){font-size:12px;line-height:1.5;color:var(--muted)}
+.shortcut-card b{margin-top:auto;padding-top:15px;font-size:12px;color:var(--blue)}
+.shortcut-contact{background:var(--navy);border-color:var(--navy)}
+.shortcut-contact strong,.shortcut-contact b{color:white}
+.shortcut-contact span:not(.shortcut-number){color:#c6d6da}
+@media(max-width:700px){
+ .home-shortcuts{margin-top:38px;padding-top:30px}
+ .shortcut-grid{grid-template-columns:1fr 1fr;gap:9px}
+ .shortcut-card{min-height:160px;padding:15px}
+ .shortcut-card strong{font-size:17px;margin-top:10px}
+}
+@media(max-width:390px){.shortcut-grid{grid-template-columns:1fr}.shortcut-card{min-height:130px}}
+
 </style>
 </head>
 <body>
@@ -227,6 +251,22 @@ main > section.page-section.is-active{display:block}
     <div class="photo-placeholder"><div class="monogram">AC</div><strong>Alexis Celaya de Cuesta</strong><span>Coloca aquí tu fotografía profesional</span></div>
    </div>
    <div class="visual-caption"><small>Una atención basada en valores</small><strong>Confianza · Respeto · Sinceridad</strong></div>
+  </div>
+  <div class="home-shortcuts" aria-label="Accesos rápidos a la información">
+   <div class="home-shortcuts-heading">
+    <span class="kicker">Explora la página</span>
+    <h2>Encuentra lo que necesitas</h2>
+    <p>Consulta rápidamente la información y entra a cada sección si deseas conocer todos los detalles.</p>
+   </div>
+   <div class="shortcut-grid">
+    <a class="shortcut-card" href="#perfil"><span class="shortcut-number">01</span><strong>Conoce a Alexis</strong><span>Mi historia, experiencia y valores</span><b>Conocer más →</b></a>
+    <a class="shortcut-card" href="#servicios"><span class="shortcut-number">02</span><strong>Servicios</strong><span>Qué tipo de atención ofrezco</span><b>Ver servicios →</b></a>
+    <a class="shortcut-card" href="#precios"><span class="shortcut-number">03</span><strong>Precios</strong><span>Atención normal y combo</span><b>Consultar precios →</b></a>
+    <a class="shortcut-card" href="#atencion"><span class="shortcut-number">04</span><strong>Cómo trabajo</strong><span>Qué sucede en una primera sesión</span><b>Conocer el proceso →</b></a>
+    <a class="shortcut-card" href="#formacion"><span class="shortcut-number">05</span><strong>Formación</strong><span>Cursos, certificados y experiencia</span><b>Ver formación →</b></a>
+    <a class="shortcut-card" href="#preguntas"><span class="shortcut-number">06</span><strong>Preguntas frecuentes</strong><span>Resuelve tus dudas antes de acudir</span><b>Leer respuestas →</b></a>
+    <a class="shortcut-card shortcut-contact" href="#contacto"><span class="shortcut-number">07</span><strong>Ubicación y contacto</strong><span>Dirección, horarios, mapa y WhatsApp</span><b>Cómo llegar →</b></a>
+   </div>
   </div>
  </div>
 </section>
@@ -368,7 +408,7 @@ main > section.page-section.is-active{display:block}
   <div class="contact-card contact-main">
    <h3>Hablemos de tu atención</h3>
    <p style="color:var(--muted);font-size:14px">Será un gusto recibirte. Atiendo en mi consultorio y, previa coordinación, también puedo atender a domicilio en la zona y alrededores.</p>
-   <div class="contact-line"><span>⌖</span><div><b>Mi consultorio</b>Calle Sonora #28, barrio Manuel Velasco Suárez, Paredón, municipio de Tonalá, Chiapas. C.P. 30503.<br><a href="https://maps.app.goo.gl/YAAywnGRGJ6XxhYV8" target="_blank" rel="noopener">Ver ubicación en Google Maps ↗</a></div></div>
+   <div class="contact-line"><span>⌖</span><div><b>Mi consultorio</b>Calle Sonora #28, barrio Manuel Velasco Suárez, Paredón, municipio de Tonalá, Chiapas. C.P. 30503.<br><a href="https://www.google.com/maps/place/Fisioterapeuta+Quiropr%C3%A1ctico+lic.+Alexis+cdc,/@16.0560164,-93.8731368,17z/data=!3m1!4b1!4m6!3m5!1s0x859499dd4d41293d:0xcfa0829caa3931be!8m2!3d16.0560164!4d-93.8705619!16s%2Fg%2F11qqnx38br?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Ver ubicación en Google Maps ↗</a></div></div>
    <div class="contact-line"><span>⌂</span><div><b>Modalidad de atención</b>En consultorio o a domicilio, según el caso y previa coordinación.</div></div>
    <div class="contact-line"><span>◷</span><div><b>Domingo a jueves</b>8:00 a. m. – 2:00 p. m. y 3:00 p. m. – 7:00 p. m.</div></div>
    <div class="contact-line"><span>◷</span><div><b>Viernes</b>8:00 a. m. – 4:00 p. m.</div></div>
@@ -383,8 +423,8 @@ main > section.page-section.is-active{display:block}
   </div>
   <div class="contact-map-card">
    <iframe title="Mapa de ubicación del consultorio" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-    src="https://www.google.com/maps?q=Calle%20Sonora%20%2328%2C%20Pared%C3%B3n%2C%20Tonal%C3%A1%2C%20Chiapas%2C%20M%C3%A9xico&output=embed"></iframe>
-   <a class="btn btn-outline map-button" href="https://maps.app.goo.gl/YAAywnGRGJ6XxhYV8" target="_blank" rel="noopener">Abrir ubicación exacta en Google Maps ↗</a>
+    src="https://www.google.com/maps?q=16.0560164%2C-93.8705619&z=17&output=embed"></iframe>
+   <a class="btn btn-outline map-button" href="https://www.google.com/maps/place/Fisioterapeuta+Quiropr%C3%A1ctico+lic.+Alexis+cdc,/@16.0560164,-93.8731368,17z/data=!3m1!4b1!4m6!3m5!1s0x859499dd4d41293d:0xcfa0829caa3931be!8m2!3d16.0560164!4d-93.8705619!16s%2Fg%2F11qqnx38br?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Abrir ubicación exacta en Google Maps ↗</a>
   </div>
   </div>
  </div>
