@@ -229,7 +229,7 @@ main > section.page-section.is-active{display:block}
 .contact-intro .kicker{justify-content:center}
 .contact-intro-note{display:inline-flex;align-items:center;gap:9px;margin-top:20px;padding:8px 14px;border:1px solid #d5e2df;border-radius:30px;background:rgba(255,255,255,.7);color:var(--navy);font-size:12px;font-weight:700}
 .contact-note-dot{width:8px;height:8px;border-radius:50%;background:#6c9b86}
-.contact-layout{grid-template-columns:1.08fr .92fr;gap:20px;align-items:stretch}
+.contact-layout{grid-template-columns:1fr;gap:22px;align-items:start}
 .contact-card{padding:30px;border-radius:18px;box-shadow:0 16px 42px rgba(16,47,70,.06)}
 .contact-card-heading{display:flex;align-items:center;gap:14px;margin-bottom:15px}
 .contact-icon{width:48px;height:48px;display:grid;place-items:center;border-radius:14px;background:#edf4f3;color:var(--blue);font-size:23px}
@@ -247,7 +247,7 @@ main > section.page-section.is-active{display:block}
 .contact-map-card{padding:24px;border-radius:18px;box-shadow:0 16px 42px rgba(16,47,70,.06);gap:14px}
 .map-card-heading p{color:var(--muted);font-size:13px;margin:9px 0 0}
 .map-place-name{padding:12px 14px;border-radius:9px;background:#edf4f3;color:var(--navy);font-size:12px;font-weight:700}
-.contact-map-card iframe{height:100%;min-height:430px;border-radius:10px}
+.contact-map-card iframe{height:480px;min-height:480px;border-radius:10px}
 .map-button{border-radius:8px}
 @media(max-width:700px){
  .contact-section{padding:54px 0 65px}
@@ -260,7 +260,7 @@ main > section.page-section.is-active{display:block}
  .contact-card,.contact-map-card{padding:21px;border-radius:15px}
  .contact-card-heading h3,.map-card-heading h3{font-size:24px}
  .contact-whatsapp{font-size:12px;padding:15px 12px}
- .contact-map-card iframe{min-height:290px}
+ .contact-map-card iframe{min-height:420px}
  .social-buttons{margin-top:14px}
  .contact-main{padding:19px 17px!important;gap:0}
  .contact-card-heading{align-items:flex-start;gap:11px;margin-bottom:12px}
@@ -268,11 +268,8 @@ main > section.page-section.is-active{display:block}
  .contact-card-heading h3{font-size:23px;line-height:1.2}
  .contact-description{font-size:13px;line-height:1.6;margin-bottom:16px}
  .contact-whatsapp{min-height:52px;justify-content:center;gap:8px;text-align:center;font-size:12px;line-height:1.35;padding:13px 10px}
- .contact-info-accordion{margin-top:16px;padding:0;border:1px solid #e1e9e7;border-radius:12px;background:#f8faf9;overflow:hidden}
- .contact-info-accordion summary{display:block;padding:15px 42px 15px 15px;position:relative;font-size:14px;line-height:1.35}
- .contact-info-accordion summary:after{position:absolute;right:15px;top:14px}
- .accordion-hint{display:block;color:var(--muted);font-size:11px;font-weight:500;margin-top:4px}
- .contact-info-content{padding:0 14px 12px}
+ .contact-details-title{margin:24px 0 5px;font-size:18px}
+ .contact-info-content{padding:0;margin-top:2px}
  .contact-info-content .contact-line{padding:11px 0;grid-template-columns:27px minmax(0,1fr);gap:9px;font-size:12px;overflow-wrap:anywhere}
  .contact-info-content .contact-line>span{width:26px;height:26px}
  .contact-info-content .contact-line b{font-size:11px}
@@ -280,7 +277,7 @@ main > section.page-section.is-active{display:block}
  .map-card-heading h3{font-size:23px!important;line-height:1.2}
  .map-card-heading p{font-size:12px;line-height:1.55}
  .map-place-name{font-size:11px;line-height:1.45;overflow-wrap:anywhere}
- .contact-map-card iframe{height:255px;min-height:255px}
+ .contact-map-card iframe{height:420px;min-height:420px}
  .map-button{width:100%;min-height:48px;font-size:12px;text-align:center;padding:12px}
 }
 
@@ -483,19 +480,17 @@ main > section.page-section.is-active{display:block}
     <div class="contact-card-heading"><span class="contact-icon">✉</span><div><span class="contact-eyebrow">Estoy para atenderte</span><h3>Hablemos por WhatsApp</h3></div></div>
     <p class="contact-description">Escríbeme para consultar disponibilidad, explicar tu situación o conocer qué tipo de atención podría ser apropiada para ti.</p>
     <a class="btn contact-whatsapp" id="whatsapp-link" href="#contacto"><span class="whatsapp-symbol">☏</span> Consultar y agendar por WhatsApp <span>↗</span></a>
-    <details class="contact-info-accordion">
-     <summary>Información para tu visita <span class="accordion-hint">Horarios, ubicación, precios y pagos</span></summary>
-     <div class="contact-info-content">
-      <div class="contact-line"><span>⌖</span><div><b>Ubicación del consultorio</b>Fisioterapeuta Quiropráctico lic. Alexis cdc<br><a href="https://www.google.com/maps/place/Fisioterapeuta+Quiropr%C3%A1ctico+lic.+Alexis+cdc,/@16.0560164,-93.8731368,17z/data=!3m1!4b1!4m6!3m5!1s0x859499dd4d41293d:0xcfa0829caa3931be!8m2!3d16.0560164!4d-93.8705619!16s%2Fg%2F11qqnx38br?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Ver ficha en Google Maps ↗</a></div></div>
-      <div class="contact-line"><span>⌂</span><div><b>Modalidad de atención</b>En consultorio o a domicilio, según el caso y previa coordinación.</div></div>
-      <div class="contact-line"><span>◷</span><div><b>Domingo a jueves</b>8:00 a. m. – 2:00 p. m. y 3:00 p. m. – 7:00 p. m.</div></div>
-      <div class="contact-line"><span>◷</span><div><b>Viernes</b>8:00 a. m. – 4:00 p. m.</div></div>
-      <div class="contact-line"><span>◷</span><div><b>Duración orientativa</b>Aproximadamente 30 minutos por zona; el tiempo puede variar.</div></div>
-      <div class="contact-line"><span>₱</span><div><b>Precios base</b>Atención normal: $400 pesos · Combo: $700 pesos.</div></div>
-      <div class="contact-line"><span>▣</span><div><b>Formas de pago</b>Efectivo y transferencia bancaria.</div></div>
-      <div class="social-buttons"><span class="social-pending">Instagram · Próximamente</span><span class="social-pending">TikTok · Próximamente</span></div>
-     </div>
-    </details>
+    <h4 class="contact-details-title">Información para tu visita</h4>
+    <div class="contact-info-content">
+     <div class="contact-line"><span>⌖</span><div><b>Ubicación del consultorio</b>Fisioterapeuta Quiropráctico lic. Alexis cdc<br><a href="https://www.google.com/maps/place/Fisioterapeuta+Quiropr%C3%A1ctico+lic.+Alexis+cdc,/@16.0560164,-93.8731368,17z/data=!3m1!4b1!4m6!3m5!1s0x859499dd4d41293d:0xcfa0829caa3931be!8m2!3d16.0560164!4d-93.8705619!16s%2Fg%2F11qqnx38br?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Ver ficha en Google Maps ↗</a></div></div>
+     <div class="contact-line"><span>⌂</span><div><b>Modalidad de atención</b>En consultorio o a domicilio, según el caso y previa coordinación.</div></div>
+     <div class="contact-line"><span>◷</span><div><b>Domingo a jueves</b>8:00 a. m. – 2:00 p. m. y 3:00 p. m. – 7:00 p. m.</div></div>
+     <div class="contact-line"><span>◷</span><div><b>Viernes</b>8:00 a. m. – 4:00 p. m.</div></div>
+     <div class="contact-line"><span>◷</span><div><b>Duración orientativa</b>Aproximadamente 30 minutos por zona; el tiempo puede variar.</div></div>
+     <div class="contact-line"><span>₱</span><div><b>Precios base</b>Atención normal: $400 pesos · Combo: $700 pesos.</div></div>
+     <div class="contact-line"><span>▣</span><div><b>Formas de pago</b>Efectivo y transferencia bancaria.</div></div>
+     <div class="social-buttons"><span class="social-pending">Instagram · Próximamente</span><span class="social-pending">TikTok · Próximamente</span></div>
+    </div>
    </div>
    <div class="contact-map-card">
     <div class="map-card-heading"><span class="contact-eyebrow">Cómo llegar</span><h3>Encuentra el consultorio</h3><p>Consulta la ubicación registrada en Google Maps y planifica tu visita.</p></div>
