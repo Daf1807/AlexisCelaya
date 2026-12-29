@@ -99,11 +99,14 @@ summary::-webkit-details-marker{display:none}
 summary:after{content:"+";color:var(--gold);font-size:21px;line-height:1}
 details[open] summary:after{content:"−"}
 details p{font-size:13px;color:var(--muted);margin:14px 0 0}
-.gallery-grid{display:grid;grid-template-columns:1.15fr 1fr 1fr;grid-template-rows:220px 220px;gap:14px}
-.gallery-item{background:#dce8e6;overflow:hidden;position:relative;min-height:190px}
-.gallery-item:first-child{grid-row:span 2}
-.gallery-item img,.gallery-item video{width:100%;height:100%;object-fit:cover}
-.gallery-placeholder{height:100%;min-height:190px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:20px;color:var(--navy);background:linear-gradient(140deg,#dce9e6,#eee8db)}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+.gallery-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;position:relative;min-width:0;aspect-ratio:4/3;box-shadow:0 8px 24px rgba(16,47,70,.06)}
+.gallery-item:first-child{grid-row:auto}
+.gallery-item img,.gallery-item video{display:block;width:100%;height:100%;object-fit:cover}
+.gallery-item video{background:#102f46;object-fit:contain}
+.gallery-item.certificate-item{grid-column:1/-1;aspect-ratio:16/9;background:#f5f7f5}
+.gallery-item.certificate-item img{object-fit:contain;padding:12px;background:#f5f7f5}
+.gallery-placeholder{position:absolute;inset:0;min-height:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:20px;color:var(--navy);background:linear-gradient(140deg,#dce9e6,#eee8db)}
 .gallery-placeholder span{font:36px var(--serif);color:var(--blue)}
 .gallery-placeholder b{font-size:12px;margin-top:8px}
 .training{display:grid;grid-template-columns:.8fr 1.2fr;gap:55px;align-items:center;margin-top:65px;padding-top:55px;border-top:1px solid var(--line)}
@@ -150,7 +153,7 @@ footer{background:#0b2639;color:#c5d4d9;padding:30px 0;font-size:12px}
  .section{padding:70px 0}.split,.training,.contact-layout{grid-template-columns:1fr;gap:30px}
  .services-grid{grid-template-columns:1fr 1fr}.service{padding:22px;min-height:205px}
  .method-grid{grid-template-columns:1fr;gap:27px}.method{padding-top:17px}.faq-grid{grid-template-columns:1fr}
- .gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:190px 160px 160px}.gallery-item:first-child{grid-row:span 2}
+ .gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.gallery-item{aspect-ratio:4/3;min-height:0}.gallery-item.certificate-item{grid-column:1/-1;aspect-ratio:4/3}.gallery-item.certificate-item img{object-fit:contain;padding:8px}
  .stat-strip{margin-top:35px}.stat strong{font-size:24px}.stat span{font-size:9px}
  .mobile-contact{display:flex;position:fixed;z-index:40;bottom:0;left:0;right:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(248,247,242,.96);border-top:1px solid var(--line);backdrop-filter:blur(12px)}
  .mobile-contact .btn{width:100%}footer{padding-bottom:88px}
@@ -159,7 +162,7 @@ footer{background:#0b2639;color:#c5d4d9;padding:30px 0;font-size:12px}
  .identity strong{font-size:15px}.identity small{font-size:9px}.logo{width:40px;height:40px}
  h1{font-size:42px}.hero-meta{gap:16px}.services-grid{grid-template-columns:1fr}.service{min-height:auto}
  .values{grid-template-columns:1fr 1fr 1fr}.value{font-size:11px;padding:12px 8px}
- .gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:175px 145px 145px}
+ .gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.gallery-item.certificate-item{aspect-ratio:4/3}
  .contact-banner{padding:28px 18px}.contact-banner h2{font-size:29px}
 }
 
@@ -432,7 +435,7 @@ main > section.page-section.is-active{display:block}
     <div class="gallery-item"><img src="trabajo-3.png" alt="Sesión de atención" onload="this.nextElementSibling.style.display='none'" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="gallery-placeholder"><span>03</span><b>Fotografía de trabajo 3</b></div></div>
     <div class="gallery-item"><video controls preload="metadata"><source src="video-1.mp4" type="video/mp4"></video><div class="gallery-placeholder"><span>▶</span><b>Video de presentación</b></div></div>
     <div class="gallery-item"><video controls preload="metadata"><source src="video-2.mp4" type="video/mp4"></video><div class="gallery-placeholder"><span>▶</span><b>Video de trabajo</b></div></div>
-    <div class="gallery-item"><img src="certificado.png" alt="Certificado de formación de Alexis" onload="this.nextElementSibling.style.display='none'" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="gallery-placeholder"><span>▤</span><b>Certificado de formación</b></div></div>
+    <div class="gallery-item certificate-item"><img src="certificado.png" alt="Certificado de formación de Alexis" onload="this.nextElementSibling.style.display='none'" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="gallery-placeholder"><span>▤</span><b>Certificado de formación</b></div></div>
    </div>
    <div class="contact-line" style="margin-top:14px;background:white;padding:16px"><span>▤</span><div><b>Certificado de formación</b>Para mostrar la fotografía del certificado, coloca el archivo como <code>certificado.png</code> en la raíz del repositorio, junto al archivo index.html.</div></div>
   </div>
