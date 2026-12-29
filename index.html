@@ -153,13 +153,7 @@ footer{background:#0b2639;color:#c5d4d9;padding:30px 0;font-size:12px}
  .section{padding:70px 0}.split,.training,.contact-layout{grid-template-columns:1fr;gap:30px}
  .services-grid{grid-template-columns:1fr 1fr}.service{padding:22px;min-height:205px}
  .method-grid{grid-template-columns:1fr;gap:27px}.method{padding-top:17px}.faq-grid{grid-template-columns:1fr}
- .gallery-grid{grid-template-columns:1fr;gap:22px;align-items:start}
- .gallery-item{aspect-ratio:auto;min-height:0;height:auto;border-radius:16px;overflow:hidden;padding:10px;background:#fff}
- .gallery-item img{width:100%;height:auto;max-height:460px;object-fit:contain;border-radius:10px;background:#f4f6f4}
- .gallery-item video{position:static!important;inset:auto!important;z-index:auto!important;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;border-radius:10px;background:#102f46}
- .gallery-item.certificate-item{grid-column:auto;aspect-ratio:auto;height:auto;padding:12px;background:#fff}
- .gallery-item.certificate-item img{width:100%;height:auto;max-height:none;object-fit:contain;padding:0;background:#f5f7f5}
- .gallery-placeholder{border-radius:10px}
+ .gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.gallery-item{aspect-ratio:4/3;min-height:0}.gallery-item.certificate-item{grid-column:1/-1;aspect-ratio:4/3}.gallery-item.certificate-item img{object-fit:contain;padding:8px}
  .stat-strip{margin-top:35px}.stat strong{font-size:24px}.stat span{font-size:9px}
  .mobile-contact{display:flex;position:fixed;z-index:40;bottom:0;left:0;right:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(248,247,242,.96);border-top:1px solid var(--line);backdrop-filter:blur(12px)}
  .mobile-contact .btn{width:100%}footer{padding-bottom:88px}
@@ -168,7 +162,7 @@ footer{background:#0b2639;color:#c5d4d9;padding:30px 0;font-size:12px}
  .identity strong{font-size:15px}.identity small{font-size:9px}.logo{width:40px;height:40px}
  h1{font-size:42px}.hero-meta{gap:16px}.services-grid{grid-template-columns:1fr}.service{min-height:auto}
  .values{grid-template-columns:1fr 1fr 1fr}.value{font-size:11px;padding:12px 8px}
- .gallery-grid{grid-template-columns:1fr;gap:20px}.gallery-item{padding:8px}.gallery-item img{max-height:400px}.gallery-item.certificate-item{aspect-ratio:auto;padding:10px}.gallery-item.certificate-item img{max-height:none}
+ .gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.gallery-item.certificate-item{aspect-ratio:4/3}
  .contact-banner{padding:28px 18px}.contact-banner h2{font-size:29px}
 }
 
@@ -460,8 +454,7 @@ main > section.page-section.is-active{display:block}
     <div class="gallery-item"><video controls preload="metadata"><source src="video-2.mp4" type="video/mp4"></video><div class="gallery-placeholder"><span>▶</span><b>Video de trabajo</b></div></div>
     <div class="gallery-item certificate-item"><img src="certificado.png" alt="Certificado de formación de Alexis" onload="this.nextElementSibling.style.display='none'" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="gallery-placeholder"><span>▤</span><b>Certificado de formación</b></div></div>
    </div>
-   <div class="contact-line" style="margin-top:14px;background:white;padding:16px"><span>▤</span><div><b>Certificado de formación</b>Para mostrar la fotografía del certificado, coloca el archivo como <code>certificado.png</code> en la raíz del repositorio, junto al archivo index.html.</div></div>
-  </div>
+   </div>
  </div>
 </section>
 
@@ -567,6 +560,11 @@ if (/^\d{10,15}$/.test(WHATSAPP_NUMBER)) {
 }
 
 document.querySelectorAll('.gallery-item video').forEach(video => {
+  video.addEventListener('loadedmetadata', () => {
+    video.style.position = 'absolute';
+    video.style.inset = '0';
+    video.style.zIndex = '2';
+  });
   video.addEventListener('error', () => { video.style.display = 'none'; });
 });
 </script>
